@@ -1,0 +1,234 @@
+.saved-patterns-card {
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid #1e293b;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(10px);
+  }
+  
+  .patterns-count {
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+    color: #020617;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+  }
+  
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #94a3b8;
+    background: #020617;
+    border-radius: 12px;
+    border: 1px dashed #334155;
+  }
+  
+  .empty-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 16px 0 8px;
+    color: #e5e7eb;
+  }
+  
+  .empty-subtitle {
+    font-size: 0.85rem;
+    color: #64748b;
+  }
+  
+  /* Liste */
+  .patterns-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 16px;
+  }
+  
+  /* Item */
+  .pattern-item {
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 16px;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .pattern-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  
+  .pattern-item:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 12px 28px rgba(56, 189, 248, 0.15);
+    transform: translateX(4px);
+  }
+  
+  .pattern-item:hover::before {
+    opacity: 1;
+  }
+  
+  /* Header */
+  .pattern-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+  }
+  
+  .pattern-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #e5e7eb;
+    flex: 1;
+    line-height: 1.4;
+  }
+  
+  /* Actions */
+  .pattern-actions {
+    display: flex;
+    gap: 6px;
+    opacity: 0.6;
+    transition: opacity 0.25s ease;
+  }
+  
+  .pattern-item:hover .pattern-actions {
+    opacity: 1;
+  }
+  
+  .action-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    background: #020617;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-size: 0.875rem;
+    color: #94a3b8;
+  }
+  
+  .action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  }
+  
+  .action-btn.copy {
+    color: #38bdf8;
+  }
+  
+  .action-btn.copy:hover {
+    background: #1e293b;
+    color: #38bdf8;
+    border-color: #38bdf8;
+  }
+  
+  .action-btn.delete {
+    color: #f87171;
+  }
+  
+  .action-btn.delete:hover {
+    background: #7f1d1d;
+    color: #fecaca;
+    border-color: #f87171;
+  }
+  
+  /* Contenu */
+  .pattern-content {
+    margin-bottom: 14px;
+  }
+  
+  /* Regex affichée */
+  .pattern-regex {
+    font-family: 'Fira Code', monospace;
+    background: #020617;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  
+  .pattern-regex .regex-delimiter {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #38bdf8;
+  }
+  
+  .pattern-regex code {
+    color: #e5e7eb;
+    font-size: 0.9rem;
+    word-break: break-all;
+    font-weight: 500;
+  }
+  
+  .regex-flags {
+    font-weight: 700;
+    color: #34d399;
+    margin-left: 6px;
+    background: rgba(52, 211, 153, 0.12);
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+  }
+  
+  /* Meta */
+  .pattern-meta {
+    display: flex;
+    gap: 16px;
+    padding: 8px 12px;
+    background: rgba(2, 6, 23, 0.6);
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+  }
+  
+  .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    font-weight: 500;
+  }
+  
+  /* Bouton charger */
+  .load-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+    color: #020617;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 6px 18px rgba(56, 189, 248, 0.35);
+  }
+  
+  .load-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.5);
+  }
+  
+  .load-btn:active {
+    transform: translateY(-1px);
+  }
+  

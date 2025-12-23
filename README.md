@@ -1,70 +1,234 @@
-# Getting Started with Create React App
+# 🎯 Regex Tester - Testeur d'Expressions Régulières
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<div align="center">
 
-## Available Scripts
+![Regex Tester](https://img.shields.io/badge/React-18.2.0-61dafb?style=for-the-badge&logo=react)
+![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
 
-In the project directory, you can run:
+**Testez et analysez vos expressions régulières en temps réel avec une interface élégante**
 
-### `npm start`
+[Demo](#) • [Fonctionnalités](#-fonctionnalités) • [Installation](#-installation) • [Utilisation](#-utilisation)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</div>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+## ✨ Fonctionnalités
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🔍 Test en Temps Réel
+- ✅ Validation instantanée de vos regex
+- ✅ Surlignage des correspondances dans le texte
+- ✅ Affichage des erreurs de syntaxe
+- ✅ Support des flags (g, i, m)
 
-### `npm run build`
+### 🎨 Interface Moderne
+- 🌙 Design dark élégant pour le code
+- 📝 Cards pour une meilleure lisibilité
+- 🎭 Highlights colorés (jaune pour les matchs)
+- ⚡ Animations fluides et transitions
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 📊 Analyse Détaillée
+- 🔢 Compteur de correspondances
+- 📍 Position de chaque match (index)
+- 👥 Groupes capturés avec badges
+- 📋 Copie rapide des résultats
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 💾 Gestion des Patterns
+- 💿 Sauvegarde locale (localStorage)
+- 📂 Liste de patterns sauvegardés
+- 🔄 Chargement rapide d'un pattern
+- 🗑️ Suppression facile
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 📚 Aide-Mémoire Intégré
+- 📖 Cheatsheet complète des regex
+- 🔤 Caractères spéciaux
+- 🔢 Quantificateurs
+- 📦 Groupes et captures
+- 🎯 Classes de caractères
 
-### `npm run eject`
+### 🚀 Exemples Rapides
+- 📧 Email
+- 📱 Téléphone
+- 🌐 URL
+- 📅 Date
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 📤 Export des Résultats
+- 💾 Export JSON et CSV des résultats
+- 📋 Copie rapide de chaque match
+- 📊 Statistiques du texte (caractères, lignes, mots)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Installation
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Prérequis
 
-## Learn More
+- **Node.js** v14.0.0 ou supérieur
+- **npm** v6.0.0 ou supérieur
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Étapes d'installation
+```bash
+# 1. Cloner le repository
+git clone https://github.com/bryanyaobd/regex-tester.git
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# 2. Accéder au dossier
+cd regex-tester
 
-### Code Splitting
+# 3. Installer les dépendances
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# 4. Lancer l'application
+npm start
+```
 
-### Analyzing the Bundle Size
+L'application sera accessible sur **http://localhost:3000**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🛠️ Technologies Utilisées
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+| Technologie | Description |
+|------------|-------------|
+| **React 18.2** | Framework UI |
+| **Lucide React** | Bibliothèque d'icônes |
+| **LocalStorage API** | Sauvegarde locale |
+| **CSS3** | Animations et styles |
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📖 Utilisation
 
-### Deployment
+### 1️⃣ Entrer votre Regex
+```
+/\d{3}-\d{3}-\d{4}/g
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Entrez votre expression régulière dans le champ principal
+- Sélectionnez les flags : **g** (global), **i** (insensible à la casse), **m** (multi-ligne)
 
-### `npm run build` fails to minify
+### 2️⃣ Tester avec du Texte
+```
+Mon numéro est 123-456-7890
+Appelez-moi au 098-765-4321
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Entrez le texte à tester
+- Les correspondances seront surlignées en jaune
+- Utilisez les exemples rapides pour tester rapidement
+
+### 3️⃣ Analyser les Résultats
+
+- **Nombre de correspondances** : Badge violet en haut
+- **Position** : Index de chaque match
+- **Groupes capturés** : Badges colorés avec les valeurs
+- **Copie** : Cliquez sur l'icône pour copier un match
+
+### 4️⃣ Sauvegarder
+
+- Cliquez sur **"Sauvegarder"** pour enregistrer votre pattern
+- Donnez-lui un nom descriptif
+- Retrouvez-le dans la sidebar "Patterns Sauvegardés"
+
+### 5️⃣ Exporter
+
+- Cliquez sur **"Exporter"** pour télécharger les résultats en JSON ou CSV pour télécharger les résultats en CSV
+- Le fichier contiendra : pattern, flags, texte de test, et tous les matchs
+
+---
+
+## 🎨 Exemples de Regex
+
+### Email
+```regex
+[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
+```
+
+### Téléphone (FR)
+```regex
+0[1-9](?:[0-9]{2}){4}
+```
+
+### URL
+```regex
+https?://[\w\-]+(\.[\w\-]+)+[/#?]?.*$
+```
+
+### Date (JJ/MM/AAAA)
+```regex
+\d{2}/\d{2}/\d{4}
+```
+
+### Code Postal (FR)
+```regex
+\d{5}
+```
+
+### Mot de Passe Fort
+```regex
+^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$
+```
+
+## 🎯 Fonctionnalités à Venir
+
+- [ ] Mode sombre complet (pas seulement les code blocks)
+- [ ] Plus d'exemples de regex
+- [ ] Historique des tests
+- [ ] Partage de patterns via URL
+- [ ] Suggestions de regex basées sur le texte
+- [ ] Tests unitaires automatiques
+- [ ] Performance metrics
+- [ ] Support de regex avancés (lookahead, lookbehind)
+
+---
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! 
+
+1. **Fork** le projet
+2. Créez votre branche (`git checkout -b feature/AmazingFeature`)
+3. Committez vos changements (`git commit -m 'Add some AmazingFeature'`)
+4. Push vers la branche (`git push origin feature/AmazingFeature`)
+5. Ouvrez une **Pull Request**
+
+---
+
+## 🐛 Signaler un Bug
+
+Ouvrez une [issue](https://github.com/bryanyaobd/regex-tester/issues) avec :
+- Description du problème
+- Étapes pour reproduire
+- Screenshots si possible
+- Navigateur et version
+
+## 👨‍💻 Auteur
+
+**Votre Nom**
+
+- Email: yaobryan22@gmail.com
+
+---
+
+## 🙏 Remerciements
+
+- [React](https://reactjs.org/) - Framework UI
+- [Lucide Icons](https://lucide.dev/) - Icônes élégantes
+- [MDN Web Docs](https://developer.mozilla.org/) - Documentation regex
+- Tous les contributeurs
+
+---
+
+## 📊 Statistiques
+
+![GitHub stars](https://img.shields.io/github/stars/votre-username/regex-tester?style=social)
+![GitHub forks](https://img.shields.io/github/forks/votre-username/regex-tester?style=social)
+
+---
+
+<div align="center">
+
+**⭐ N'oubliez pas de mettre une étoile si ce projet vous aide ! ⭐**
+
+Made with ❤️ and ☕
+
+</div>

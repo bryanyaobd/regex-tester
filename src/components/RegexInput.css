@@ -1,0 +1,156 @@
+.regex-input-card {
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  }
+  
+  /* ================= HEADER ================= */
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #e5e7eb;
+  }
+  
+  /* ================= STATUS ================= */
+  
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  
+  .status.success {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+  }
+  
+  .status.error {
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+  }
+  
+  /* ================= REGEX INPUT ================= */
+  
+  .regex-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 14px;
+    transition: all 0.25s ease;
+  }
+  
+  .regex-input-wrapper:focus-within {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+  }
+  
+  .regex-delimiter {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #6366f1;
+    font-family: 'Fira Code', monospace;
+  }
+  
+  /* Champ regex */
+  .regex-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-size: 1rem;
+    font-family: 'Fira Code', monospace;
+    color: #e5e7eb;
+    outline: none;
+  }
+  
+  .regex-input::placeholder {
+    color: #64748b;
+  }
+  
+  .regex-input.error {
+    color: #f87171;
+  }
+  
+  /* ================= FLAGS ================= */
+  
+  .flags-container {
+    display: flex;
+    gap: 6px;
+    margin-left: 8px;
+  }
+  
+  .flag-btn {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: 'Fira Code', monospace;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+  
+  .flag-btn:hover {
+    border-color: #6366f1;
+    color: #6366f1;
+  }
+  
+  .flag-btn.active {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    border-color: #6366f1;
+    color: #ffffff;
+  }
+  
+  /* ================= ERROR ================= */
+  
+  .error-message {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 12px;
+    background: rgba(239, 68, 68, 0.15);
+    border-left: 4px solid #ef4444;
+    border-radius: 8px;
+    color: #fca5a5;
+    font-size: 0.875rem;
+  }
+  
+  /* ================= FLAGS INFO ================= */
+  
+  .flags-info {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #1e293b;
+  }
+  
+  .flag-item {
+    font-size: 0.875rem;
+    color: #94a3b8;
+    margin-bottom: 8px;
+  }
+  
+  .flag-item strong {
+    color: #6366f1;
+    font-family: 'Fira Code', monospace;
+    margin-right: 4px;
+  }
+  
